@@ -1,0 +1,69 @@
+{
+  "club_name_en": "Multifabs Sporting Club",
+  "club_name_bn": "মাল্টিফ্যাবস স্পোর্টিং ক্লাব",
+  "short_name": "MS Club",
+  "website": "https://www.msclub.com.bd",
+  "colors": {
+    "brand_green": "#03844B",
+    "brand_red": "#EA1B22",
+    "brand_blue": "#1E56A9",
+    "brand_gold": "#F8A41F",
+    "primary_dark": "#111111",
+    "accent_highlight": "#F8A41F",
+    "secondary_accent": "#FF6B00",
+    "text_light": "#FFFFFF",
+    "text_stroke": "#000000"
+  },
+  "assets": {
+    "crest_logo": "brand/logos/crest.png",
+    "title_font_bn": "brand/fonts/title_bn.ttf",
+    "title_font_bn_fallback": "C:/Windows/Fonts/NirmalaB.ttf",
+    "title_font_en": "brand/fonts/title_en.ttf",
+    "title_font_en_fallback": "C:/Windows/Fonts/impact.ttf",
+    "outro_sting": {
+      "enabled": false,
+      "path": "brand/intros_outros/outro_sting.mp4",
+      "max_duration_sec": 1.2
+    }
+  },
+  "overlays": {
+    "title": {
+      "enabled": true,
+      "position": "top_center",
+      "y_min_pct": 8,
+      "y_max_pct": 22,
+      "max_lines": 2,
+      "stroke_width_px": 10,
+      "highlight_mode": "accent_keyword",
+      "animation": "static"
+    },
+    "watermark": {
+      "enabled": true,
+      "mode": "logo",
+      "text_fallback": "@MultifabsSportingClub",
+      "position": "bottom_left_safe",
+      "x_pct": 5,
+      "y_pct": 79,
+      "opacity": 0.72,
+      "max_width_pct": 18
+    }
+  },
+  "social_defaults": {
+    "location_tag": "",
+    "default_hashtags_en": [
+      "#MultifabsSportingClub",
+      "#MSClub",
+      "#Volleyball",
+      "#BangladeshVolleyball",
+      "#SportsReels",
+      "#VolleyballHighlights"
+    ],
+    "default_hashtags_bn": [
+      "#মাল্টিফ্যাবসস্পোর্টিং",
+      "#ভলিবল",
+      "#ভলিবলটুর্নামেন্ট",
+      "#বাংলাদেশভলিবল"
+    ],
+    "mentions": []
+  }
+}

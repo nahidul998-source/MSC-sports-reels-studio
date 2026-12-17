@@ -1,0 +1,25 @@
+[project]
+name = "msclub-volleyball-reels"
+version = "0.1.0"
+description = "Autonomous AI volleyball video editor for Multifabs Sporting Club 9:16 sports reels"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+vision = [
+    "numpy>=1.26",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.4",
+]
+audio = [
+    "librosa>=0.10",
+    "soundfile>=0.12",
+]
+all = [
+    "numpy>=1.26",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.4",
+    "librosa>=0.10",
+    "soundfile>=0.12",
+]

@@ -1,0 +1,56 @@
+# Heavy media binaries (raw footage, proxies, renders, audio, images in drop-zones)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.m4v
+*.mts
+*.m2ts
+*.webm
+*.wav
+*.mp3
+*.aac
+*.flac
+*.m4a
+*.ogg
+
+# Generated work artifacts and exports
+work/proxies/*
+work/edl/*.json
+work/qc/*
+exports/*
+
+# User-dropped media & brand binaries (keep configs & .gitkeep)
+footage/raw/*
+brand/logos/*
+brand/fonts/*
+brand/intros_outros/*
+assets/music/*
+assets/sfx/*
+
+# Keep directory placeholders
+!.gitkeep
+!work/proxies/.gitkeep
+!work/edl/.gitkeep
+!work/qc/.gitkeep
+!exports/.gitkeep
+!footage/raw/.gitkeep
+!brand/logos/.gitkeep
+!brand/fonts/.gitkeep
+!brand/intros_outros/.gitkeep
+!assets/music/.gitkeep
+!assets/sfx/.gitkeep
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
