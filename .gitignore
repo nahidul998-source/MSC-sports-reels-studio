@@ -18,7 +18,16 @@
 work/proxies/*
 work/edl/*.json
 work/qc/*
+work/segments/
+work/audio/
 exports/*
+
+# Local raw footage folders
+17 12/
+20-12/
+
+# Local VS Code workspace file
+*.code-workspace
 
 # User-dropped media & brand binaries (keep configs & .gitkeep)
 footage/raw/*

@@ -182,6 +182,373 @@
         "lufs_tolerance": 1.5,
         "min_bitrate_mbps": 7.0
       }
+    },
+    "dramatic_trailer_climax": {
+      "description": "High-drama sports trailer template: tense cold-open faceoff, lossless 4K telephoto push-in on climax kill, speed-ramped slow-mo eruption, layered sub-bass booms/risers, and broadcast badge + top scrim.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 60,
+      "max_native_fps": 120,
+      "duration_sec": {
+        "min": 16.0,
+        "target": 21.5,
+        "max": 26.0
+      },
+      "slow_motion": {
+        "mode": "multi_phase_ramp",
+        "factor": 0.45,
+        "prefer_native_fps_conform": true
+      },
+      "editing": {
+        "cut_style": "trailer_tension_to_eruption",
+        "impact_flash": true,
+        "trailing_black_max_sec": 0.0
+      },
+      "safe_zones": {
+        "top_title_y_pct": [8, 22],
+        "action_y_pct": [24, 76],
+        "watermark_y_pct": [77, 81],
+        "bottom_ui_reserved_y_pct": [82, 100],
+        "right_ui_reserved_x_pct": [84, 100]
+      },
+      "color_grade": {
+        "look": "pro_broadcast_skin_protected",
+        "tonemap_desat": 0,
+        "lut3d": "presets/luts/msclub_pro_skin_indoor.cube",
+        "cas_strength": 0.34,
+        "eq_contrast": 1.0,
+        "eq_saturation": 1.0,
+        "eq_brightness": 0.0,
+        "unsharp_luma_amount": 0.0,
+        "vignette": false,
+        "letterbox": false
+      },
+      "audio": {
+        "target_lufs": -14.0,
+        "true_peak_db": -1.8,
+        "sfx_enabled": true
+      },
+      "qc_thresholds": {
+        "max_black_tail_sec": 0.05,
+        "max_freeze_sec": 1.2,
+        "lufs_tolerance": 1.5,
+        "min_bitrate_mbps": 8.0
+      }
+    },
+    "pro_highlight_reel": {
+      "description": "60fps A+ matchday highlight template: airborne kill hook in <=2.5s, rapid-fire blocks and spikes with sub-bass booms, whip whooshes, impact flashes, and intimate squad celebration payoff.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 60,
+      "max_native_fps": 120,
+      "duration_sec": {
+        "min": 16.0,
+        "target": 23.0,
+        "max": 28.0
+      },
+      "slow_motion": {
+        "mode": "speed_ramp",
+        "factor": 0.45,
+        "prefer_native_fps_conform": true
+      },
+      "editing": {
+        "cut_style": "high_impact_montage",
+        "hook_max_sec": 2.5,
+        "impact_flash": true,
+        "trailing_black_max_sec": 0.0
+      },
+      "safe_zones": {
+        "top_title_y_pct": [8, 22],
+        "action_y_pct": [24, 76],
+        "watermark_y_pct": [77, 81],
+        "bottom_ui_reserved_y_pct": [82, 100],
+        "right_ui_reserved_x_pct": [84, 100]
+      },
+      "color_grade": {
+        "look": "pro_broadcast_skin_protected",
+        "tonemap_desat": 0,
+        "lut3d": "presets/luts/msclub_pro_skin_indoor.cube",
+        "cas_strength": 0.34,
+        "eq_contrast": 1.0,
+        "eq_saturation": 1.0,
+        "eq_brightness": 0.0,
+        "unsharp_luma_amount": 0.0,
+        "vignette": false,
+        "letterbox": false
+      },
+      "audio": {
+        "target_lufs": -14.0,
+        "true_peak_db": -1.8,
+        "sfx_enabled": true
+      },
+      "qc_thresholds": {
+        "max_black_tail_sec": 0.05,
+        "max_freeze_sec": 1.0,
+        "lufs_tolerance": 1.5,
+        "min_bitrate_mbps": 8.0
+      }
+    },
+    "signature_one_take_pro": {
+      "description": "Uninterrupted single-rally slow-mo master with pro skin-tone LUT, CAS crispness, broadcast header badge, and subtle sub-bass impact booms on block and spike kill.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 30,
+      "max_native_fps": 60,
+      "duration_sec": {
+        "min": 14.0,
+        "target": 21.5,
+        "max": 24.0
+      },
+      "slow_motion": {
+        "mode": "speed_ramp",
+        "factor": 0.62,
+        "prefer_native_fps_conform": true
+      },
+      "editing": {
+        "cut_style": "continuous_single_rally",
+        "trailing_black_max_sec": 0.0
+      },
+      "safe_zones": {
+        "top_title_y_pct": [8, 22],
+        "action_y_pct": [24, 76],
+        "watermark_y_pct": [77, 81],
+        "bottom_ui_reserved_y_pct": [82, 100],
+        "right_ui_reserved_x_pct": [84, 100]
+      },
+      "color_grade": {
+        "look": "pro_broadcast_skin_protected",
+        "tonemap_desat": 0,
+        "lut3d": "presets/luts/msclub_pro_skin_indoor.cube",
+        "cas_strength": 0.30,
+        "eq_contrast": 1.0,
+        "eq_saturation": 1.0,
+        "eq_brightness": 0.0,
+        "unsharp_luma_amount": 0.0,
+        "vignette": false,
+        "letterbox": false
+      },
+      "audio": {
+        "target_lufs": -14.0,
+        "true_peak_db": -1.8,
+        "sfx_enabled": true
+      },
+      "qc_thresholds": {
+        "max_black_tail_sec": 0.05,
+        "max_freeze_sec": 1.5,
+        "lufs_tolerance": 1.5,
+        "min_bitrate_mbps": 7.0
+      }
+    },
+    "micro_hook_14s": {
+      "description": "High-retention 10-16s single-action shock hook: opens mid-air at climax, mid-air freeze callout, moody arena cinema look, sharp impact boom, and clean loop ending.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 60,
+      "max_native_fps": 120,
+      "duration_sec": { "min": 10.0, "target": 13.5, "max": 16.0 },
+      "slow_motion": { "mode": "speed_ramp", "factor": 0.45, "prefer_native_fps_conform": true },
+      "editing": { "cut_style": "shock_hook_single_climax", "hook_max_sec": 1.8, "impact_flash": true, "impact_shake": true, "trailing_black_max_sec": 0.0 },
+      "safe_zones": { "top_title_y_pct": [8, 22], "action_y_pct": [24, 76], "watermark_y_pct": [77, 81], "bottom_ui_reserved_y_pct": [82, 100], "right_ui_reserved_x_pct": [84, 100] },
+      "color_grade": { "look": "moody_arena_cinema", "tonemap_desat": 0, "lut3d": "presets/luts/msclub_moody_arena_cinema.cube", "cas_strength": 0.34, "vignette": false, "letterbox": false },
+      "audio": { "target_lufs": -14.0, "true_peak_db": -1.8, "sfx_enabled": true },
+      "qc_thresholds": { "max_black_tail_sec": 0.05, "max_freeze_sec": 1.2, "lufs_tolerance": 1.5, "min_bitrate_mbps": 8.0 }
+    },
+    "freeze_frame_breakdown": {
+      "description": "Dramatic sports breakdown: approach -> 0.5-0.65s mid-air freeze-frame with spotlight contrast & English callout -> snap impact shake + sub-boom -> whip-pan xfade transitions -> split-screen climax.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 60,
+      "max_native_fps": 120,
+      "duration_sec": { "min": 11.0, "target": 15.0, "max": 20.0 },
+      "slow_motion": { "mode": "freeze_plus_slowmo", "factor": 0.50, "prefer_native_fps_conform": true },
+      "editing": { "cut_style": "freeze_breakdown_whip", "hook_max_sec": 2.0, "impact_flash": true, "impact_shake": true, "trailing_black_max_sec": 0.0 },
+      "safe_zones": { "top_title_y_pct": [8, 22], "action_y_pct": [24, 76], "watermark_y_pct": [77, 81], "bottom_ui_reserved_y_pct": [82, 100], "right_ui_reserved_x_pct": [84, 100] },
+      "color_grade": { "look": "moody_arena_cinema", "tonemap_desat": 0, "lut3d": "presets/luts/msclub_moody_arena_cinema.cube", "cas_strength": 0.34, "vignette": false, "letterbox": false },
+      "audio": { "target_lufs": -14.0, "true_peak_db": -1.8, "sfx_enabled": true },
+      "qc_thresholds": { "max_black_tail_sec": 0.05, "max_freeze_sec": 1.5, "lufs_tolerance": 1.5, "min_bitrate_mbps": 8.0 }
+    },
+    "player_spotlight_profile": {
+      "description": "Athlete hero reel: jersey/portrait intro with clean English lower-third card (#number, name, role), 3-4 signature plays in slow-mo + impact shake, ending on locked-in hero walk-off.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 60,
+      "max_native_fps": 120,
+      "duration_sec": { "min": 14.0, "target": 18.0, "max": 24.0 },
+      "slow_motion": { "mode": "speed_ramp", "factor": 0.50, "prefer_native_fps_conform": true },
+      "editing": { "cut_style": "athlete_micro_profile", "player_card": true, "impact_flash": true, "trailing_black_max_sec": 0.0 },
+      "safe_zones": { "top_title_y_pct": [8, 22], "action_y_pct": [24, 76], "watermark_y_pct": [77, 81], "bottom_ui_reserved_y_pct": [82, 100], "right_ui_reserved_x_pct": [84, 100] },
+      "color_grade": { "look": "pro_broadcast_skin_protected", "tonemap_desat": 0, "lut3d": "presets/luts/msclub_pro_skin_indoor.cube", "cas_strength": 0.32, "vignette": false, "letterbox": false },
+      "audio": { "target_lufs": -14.0, "true_peak_db": -1.8, "sfx_enabled": true },
+      "qc_thresholds": { "max_black_tail_sec": 0.05, "max_freeze_sec": 1.2, "lufs_tolerance": 1.5, "min_bitrate_mbps": 8.0 }
+    },
+    "split_screen_duel": {
+      "description": "Stacked 2-up vertical split-screen (1080x958 top + 4px gold divider + 1080x958 bottom) pairing attack/defense, play/celebration, or multi-angle views simultaneously.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 60,
+      "max_native_fps": 120,
+      "duration_sec": { "min": 10.0, "target": 15.0, "max": 22.0 },
+      "slow_motion": { "mode": "constant_or_ramp", "factor": 0.60, "prefer_native_fps_conform": true },
+      "editing": { "cut_style": "vertical_2up_split", "trailing_black_max_sec": 0.0 },
+      "safe_zones": { "top_title_y_pct": [8, 22], "action_y_pct": [24, 76], "watermark_y_pct": [77, 81], "bottom_ui_reserved_y_pct": [82, 100], "right_ui_reserved_x_pct": [84, 100] },
+      "color_grade": { "look": "pro_broadcast_skin_protected", "tonemap_desat": 0, "lut3d": "presets/luts/msclub_pro_skin_indoor.cube", "cas_strength": 0.32, "vignette": false, "letterbox": false },
+      "audio": { "target_lufs": -14.0, "true_peak_db": -1.8, "sfx_enabled": true },
+      "qc_thresholds": { "max_black_tail_sec": 0.05, "max_freeze_sec": 1.2, "lufs_tolerance": 1.5, "min_bitrate_mbps": 8.0 }
+    },
+    "moody_arena_cinema": {
+      "description": "Dramatic dark-arena cinema look: crushed shadows, cool slate gym ambience, warm skin protection, extended hangtime slow-mo, and deep tension soundscape.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 60,
+      "max_native_fps": 120,
+      "duration_sec": { "min": 16.0, "target": 21.0, "max": 26.0 },
+      "slow_motion": { "mode": "speed_ramp", "factor": 0.45, "prefer_native_fps_conform": true },
+      "editing": { "cut_style": "moody_cinematic_arc", "impact_flash": true, "trailing_black_max_sec": 0.0 },
+      "safe_zones": { "top_title_y_pct": [8, 22], "action_y_pct": [24, 76], "watermark_y_pct": [77, 81], "bottom_ui_reserved_y_pct": [82, 100], "right_ui_reserved_x_pct": [84, 100] },
+      "color_grade": { "look": "moody_arena_cinema", "tonemap_desat": 0, "lut3d": "presets/luts/msclub_moody_arena_cinema.cube", "cas_strength": 0.34, "vignette": false, "letterbox": false },
+      "audio": { "target_lufs": -14.0, "true_peak_db": -1.8, "sfx_enabled": true },
+      "qc_thresholds": { "max_black_tail_sec": 0.05, "max_freeze_sec": 1.2, "lufs_tolerance": 1.5, "min_bitrate_mbps": 8.0 }
+    },
+    "grand_final_long_rally": {
+      "description": "Uncut extended Grand Final rally in clean sports grade with subtle lossless 4K push-in on the winning celebration huddle.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 60,
+      "max_native_fps": 120,
+      "duration_sec": {
+        "min": 18.0,
+        "target": 28.0,
+        "max": 38.0
+      },
+      "slow_motion": {
+        "mode": "gentle_slowmo",
+        "factor": 0.78,
+        "prefer_native_fps_conform": true
+      },
+      "editing": {
+        "cut_style": "continuous_long_rally",
+        "trailing_black_max_sec": 0.0
+      },
+      "safe_zones": {
+        "top_title_y_pct": [8, 22],
+        "action_y_pct": [24, 76],
+        "watermark_y_pct": [77, 81],
+        "bottom_ui_reserved_y_pct": [82, 100],
+        "right_ui_reserved_x_pct": [84, 100]
+      },
+      "color_grade": {
+        "look": "pro_broadcast_skin_protected",
+        "tonemap_desat": 0,
+        "lut3d": "presets/luts/msclub_pro_skin_indoor.cube",
+        "cas_strength": 0.30,
+        "vignette": false,
+        "letterbox": false
+      },
+      "audio": {
+        "target_lufs": -14.0,
+        "true_peak_db": -1.8,
+        "sfx_enabled": true
+      },
+      "qc_thresholds": {
+        "max_black_tail_sec": 0.05,
+        "max_freeze_sec": 1.5,
+        "lufs_tolerance": 1.5,
+        "min_bitrate_mbps": 8.0
+      }
+    },
+    "ultra_slowmo_hero": {
+      "description": "True native 120fps -> 30fps (0.25x) single-action athlete showcase with tight 4K telephoto framing and zero text overlays.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 30,
+      "max_native_fps": 120,
+      "duration_sec": {
+        "min": 11.0,
+        "target": 14.5,
+        "max": 18.0
+      },
+      "slow_motion": {
+        "mode": "constant",
+        "factor": 0.25,
+        "prefer_native_fps_conform": true
+      },
+      "editing": {
+        "cut_style": "single_action_ultra_slowmo",
+        "trailing_black_max_sec": 0.0
+      },
+      "safe_zones": {
+        "top_title_y_pct": [8, 22],
+        "action_y_pct": [24, 76],
+        "watermark_y_pct": [77, 81],
+        "bottom_ui_reserved_y_pct": [82, 100],
+        "right_ui_reserved_x_pct": [84, 100]
+      },
+      "color_grade": {
+        "look": "pro_broadcast_skin_protected",
+        "tonemap_desat": 0,
+        "lut3d": "presets/luts/msclub_pro_skin_indoor.cube",
+        "cas_strength": 0.32,
+        "vignette": false,
+        "letterbox": false
+      },
+      "audio": {
+        "target_lufs": -14.0,
+        "true_peak_db": -1.8,
+        "sfx_enabled": true
+      },
+      "qc_thresholds": {
+        "max_black_tail_sec": 0.05,
+        "max_freeze_sec": 1.5,
+        "lufs_tolerance": 1.5,
+        "min_bitrate_mbps": 7.0
+      }
+    },
+    "grand_final_60s_cinema": {
+      "description": "Flagship 60-second dramatic Grand Final highlights reel combining all key action arcs, slow-mo kills/blocks, sportsmanship, and Runners-Up trophy finale.",
+      "resolution": [1080, 1920],
+      "aspect_ratio": "9:16",
+      "target_fps": 30,
+      "max_native_fps": 120,
+      "duration_sec": {
+        "min": 55.0,
+        "target": 59.6,
+        "max": 60.5
+      },
+      "slow_motion": {
+        "mode": "multi_phase_slowmo",
+        "factor": 0.50,
+        "prefer_native_fps_conform": true
+      },
+      "editing": {
+        "cut_style": "five_act_grand_final_cinema",
+        "trailing_black_max_sec": 0.0
+      },
+      "safe_zones": {
+        "top_title_y_pct": [8, 22],
+        "action_y_pct": [24, 76],
+        "watermark_y_pct": [77, 81],
+        "bottom_ui_reserved_y_pct": [82, 100],
+        "right_ui_reserved_x_pct": [84, 100]
+      },
+      "color_grade": {
+        "look": "pro_broadcast_skin_protected",
+        "tonemap_desat": 0,
+        "lut3d": "presets/luts/msclub_pro_skin_indoor.cube",
+        "cas_strength": 0.34,
+        "vignette": false,
+        "letterbox": false
+      },
+      "audio": {
+        "target_lufs": -14.0,
+        "true_peak_db": -1.8,
+        "sfx_enabled": true
+      },
+      "qc_thresholds": {
+        "max_black_tail_sec": 0.05,
+        "max_freeze_sec": 1.5,
+        "lufs_tolerance": 1.5,
+        "min_bitrate_mbps": 8.0
+      }
     }
   }
 }

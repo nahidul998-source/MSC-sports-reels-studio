@@ -29,6 +29,10 @@
   "overlays": {
     "title": {
       "enabled": true,
+      "language": "en",
+      "english_only_default": true,
+      "badge_enabled": false,
+      "no_tech_specs_in_text": true,
       "position": "top_center",
       "y_min_pct": 8,
       "y_max_pct": 22,

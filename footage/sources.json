@@ -5,6 +5,20 @@
       "label": "Bijoy Dibos Volleyball (Local E: Download)",
       "path": "e:\\downloads 2026 12\\12-17\\drive-download-20261217T055404Z-1-001",
       "read_only": true,
+      "enabled": false
+    },
+    {
+      "id": "navy_vs_msclub_2026_12_17",
+      "label": "Bangladesh Navy vs Multifabs Sporting Club (17 12)",
+      "path": "e:\\Reels msclub\\17 12",
+      "read_only": true,
+      "enabled": false
+    },
+    {
+      "id": "final_army_vs_msclub_2026_12_20",
+      "label": "Final Match: Multifabs Sporting Club vs Bangladesh Army (20-12)",
+      "path": "e:\\Reels msclub\\20-12",
+      "read_only": true,
       "enabled": true
     }
   ]
